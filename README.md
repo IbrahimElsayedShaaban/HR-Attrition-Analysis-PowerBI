@@ -31,8 +31,8 @@ The project includes an interactive HR Analytics Dashboard featuring employee de
 | Data Visualization         | Presenting analytical findings          |
 
 ## Dashboard Preview
-HR Attrition Analysis Dashboard.png
-
+[HR Attrition Analysis Dashboard.png
+](https://github.com/IbrahimElsayedShaaban/HR-Attrition-Analysis-PowerBI/blob/45183a96ec4a6e3df3da529aa5597206164ca3fa/HR%20Attrition%20Analysis%20Dashboard.png)
 ## Key Performance Indicators (KPIs)
 
 The dashboard provides an overview of the organization's HR metrics:
